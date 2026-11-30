@@ -620,3 +620,118 @@ img.image-fallback{object-fit:cover;background:#241716}
     height: 240px;
   }
 }
+
+
+/* ==========================================================================
+   MOBILE FOOTER & HEADER POLISH (Fixes .footmain & .footbottom on mobile)
+   ========================================================================== */
+@media (max-width: 760px) {
+  .footer {
+    padding: 48px 7% 26px;
+  }
+  .footmain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding-bottom: 32px;
+  }
+  .footmain .logo {
+    order: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .footmain .logo > b {
+    width: 46px;
+    height: 46px;
+    font-size: 22px;
+  }
+  .footmain .logo strong {
+    font-size: 12px;
+    letter-spacing: 2.2px;
+  }
+  .footmain .logo small {
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-top: 4px;
+  }
+  .footmain p {
+    order: 2;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .footmain .outlinebtn {
+    order: 3;
+    margin: 4px 0 0;
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+    padding: 14px 20px;
+  }
+  .footbottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding-top: 20px;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 420px) {
+  header .logo {
+    gap: 8px;
+  }
+  header .logo > b {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+  header .logo strong {
+    font-size: 9.5px;
+    letter-spacing: 1.4px;
+  }
+  header .logo small {
+    font-size: 6px;
+    letter-spacing: 2px;
+  }
+  .book {
+    padding: 9px 10px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+
+
+/* ==========================================================================
+   FIX MONOGRAM BOX (G A) WRAPPING INSIDE .logo > b
+   ========================================================================== */
+.logo > b {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  letter-spacing: -2px;
+  padding-right: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.logo > b span {
+  display: inline;
+  line-height: 1;
+}
+@media (max-width: 760px) {
+  .footmain .logo > b {
+    width: 52px;
+    height: 52px;
+    font-size: 23px;
+    letter-spacing: -2px;
+    padding-right: 2px;
+  }
+}
